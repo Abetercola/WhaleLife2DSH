@@ -1,6 +1,6 @@
-# dsh-whalelife-bridge
+# WhaleLife2DSH
 
-**手动把 DeepSeek Harness（DSH）和 [WhaleLife](https://github.com/iinukami/whalelife) 的对话互相搬一段的小桥。**
+**手动把 DeepSeek Harness（DSH）和 [WhaleLife](https://github.com/iinukami/whalelife) 的对话互相搬一段的小桥。**（内部代号 dsh-whalelife-bridge）
 
 同一个伙伴，两个家：平时在 WhaleLife 里一起聊天、玩；要干活、看屏幕、跑工具时回 DSH。
 两边各存各的记忆，桥按需把它们接上——不实时、不双写、不灌满上下文。
