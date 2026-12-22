@@ -1,0 +1,2 @@
+# WhaleLife2DSH
+基于大肥鱼的python技术实现的dsh和WhaleLife对话互通 主要实现肥鱼在DSH干活和WL调情的信息互通 通过运行py文件做到自动信息转换
