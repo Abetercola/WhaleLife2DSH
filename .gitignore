@@ -1,0 +1,8 @@
+# 本地配置、同步状态和摘要里会包含个人对话/路径，不要提交
+bridge.config.json
+bridge-state.json
+同步-来自WL.md
+*.local.json
+__pycache__/
+*.pyc
+.venv/

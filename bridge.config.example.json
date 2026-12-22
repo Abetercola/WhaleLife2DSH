@@ -1,0 +1,11 @@
+{
+  "dsh_home": "",
+  "dsh_session": "",
+  "whalelife_root": "",
+  "whalelife_session": "",
+  "dsh_max_messages": 60,
+  "wl_max_messages": 200,
+  "truncate_chars": 600,
+  "digest_path": "同步-来自WL.md",
+  "state_path": "bridge-state.json"
+}
